@@ -1,8 +1,8 @@
 ﻿#pragma once
 
-#include "Scene.h"
-#include "Camera.h"
-#include "ModelAnimation.h"
+#include "30_Scenes/Base/Scene.h"
+#include "10_Core/Camera/Base/Camera.h"
+#include "10_Core/Animation/ModelAnimation.h"
 
 #include <string>
 #include <vector>

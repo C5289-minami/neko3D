@@ -13,8 +13,8 @@
 #include <vector>
 #include <array>
 #ifndef NDEBUG
-#include "imgui.h"
-#include "PresentationCollision.h"
+#include "imgui/imgui.h"
+#include "10_Core/PresentationCollision.h"
 #endif
 
 void SceneManager::Init()

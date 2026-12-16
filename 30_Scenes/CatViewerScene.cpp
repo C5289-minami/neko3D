@@ -1,10 +1,10 @@
 ﻿#include "CatViewerScene.h"
 
-#include "ResourceKeys.h"
-#include "ResourceManager.h"
-#include "SceneManager.h"
-#include "DxConv.h"
-#include "EffectManager.h"
+#include "20_Resources/ResourceKeys.h"
+#include "20_Resources/ResourceManager.h"
+#include "30_Scenes/Base/SceneManager.h"
+#include "10_Core/Math/DxConv.h"
+#include "40_Gameplay/Effects/EffectManager.h"
 
 #include <algorithm>
 #include <array>
@@ -12,7 +12,7 @@
 #include <limits>
 
 #ifndef NDEBUG
-#include "imgui.h"
+#include "imgui/imgui.h"
 #endif
 
 namespace

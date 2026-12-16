@@ -6,7 +6,7 @@
 #include <algorithm>
 
 #ifndef NDEBUG
-#include "imgui.h"
+#include "imgui/imgui.h"
 #endif // !NDEBUG
 
 

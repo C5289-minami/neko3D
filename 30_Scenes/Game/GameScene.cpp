@@ -15,7 +15,7 @@
 #include "10_Core/Math/DxConv.h"
 
 #ifndef NDEBUG
-#include "imgui.h"
+#include "imgui/imgui.h"
 #endif
 
 namespace

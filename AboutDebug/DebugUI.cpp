@@ -7,12 +7,12 @@
 
 #include <d3d11.h>
 #include <wrl/client.h>
-#include "UiFramebufferScale.h"
+#include "AboutDebug/UiFramebufferScale.h"
 #include "DxLib.h"
 #include "10_Core/GameContext.h"
 #include "10_Core/Camera/Base/Camera.h"
 
-#include "imgui.h"
+#include "imgui/imgui.h"
 #include "backends/imgui_impl_win32.h"
 #include "backends/imgui_impl_dx11.h"
 

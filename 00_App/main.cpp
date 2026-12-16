@@ -5,7 +5,7 @@
 #include "DxPlus/DxPlus.h"
 #include "30_Scenes/Base/SceneManager.h"
 
-#include "imgui.h"
+#include "imgui/imgui.h"
 #include "backends/imgui_impl_win32.h"
 
 #include "./SSPlayer/SS6Player.h"

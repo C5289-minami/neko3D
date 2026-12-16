@@ -11,7 +11,7 @@
 #include <algorithm>
 #include <cmath>
 #ifndef NDEBUG
-#include "imgui.h"
+#include "imgui/imgui.h"
 #endif
 
 #include "40_Gameplay/Actors/Player/Player.h"

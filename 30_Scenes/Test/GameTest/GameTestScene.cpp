@@ -11,7 +11,7 @@
 #include "10_Core/Math/DxConv.h"
 #include "DxLib.h"
 #ifndef NDEBUG
-#include "imgui.h"
+#include "imgui/imgui.h"
 #endif
 #include "Shader/Setting/ToonSetting/ToonSettings.h"
 #include "Shader/Setting/OutlineSetting/OutlineSettings.h"

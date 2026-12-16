@@ -12,7 +12,7 @@
 #include <cmath>
 
 #ifndef NDEBUG
-#include "imgui.h"
+#include "imgui/imgui.h"
 #endif
 
 namespace Camera

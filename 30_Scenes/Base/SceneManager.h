@@ -3,7 +3,7 @@
 // =============================
 #pragma once
 #include "30_Scenes/Base/Scene.h"
-#include "PresentationClock.h"
+#include "10_Core/PresentationClock.h"
 #include "10_Core/GameContext.h"
 #include "AboutDebug/DebugUI.h"
 #include "10_Core/Consts.h"
@@ -19,7 +19,7 @@
 #include "30_Scenes/Test/Status/StatusTestScene.h"
 #include "30_Scenes/Test/ModelConfig/ModelConfigScene.h"
 #include "30_Scenes/Test/GameTest/GameTestScene.h"
-#include "CatViewerScene.h"
+#include "30_Scenes/CatViewerScene.h"
 #endif
 
 enum class SceneID { 

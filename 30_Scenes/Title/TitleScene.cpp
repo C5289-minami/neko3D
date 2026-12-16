@@ -6,7 +6,7 @@
 #include "30_Scenes/Base/SceneManager.h"
 #include "20_Resources/ResourceKeys.h"
 #ifndef NDEBUG
-#include "imgui.h"
+#include "imgui/imgui.h"
 #endif // !NDEBUG
 #include "10_Core/UI/UIManager.h"
 

@@ -1,6 +1,6 @@
 ﻿#pragma once
 
-#include "CameraDirector.h"
+#include "10_Core/Camera/Director/CameraDirector.h"
 
 // A presentation view changes drawing only. Scripted cameras and gameplay keep
 // updating underneath it, so boss events cannot replace the selected view.

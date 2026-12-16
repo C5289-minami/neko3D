@@ -1,12 +1,12 @@
 ﻿#pragma once
 
-#include "GameContext.h"
-#include "DxConv.h"
+#include "10_Core/GameContext.h"
+#include "10_Core/Math/DxConv.h"
 
 #include <algorithm>
 
 #ifndef NDEBUG
-#include "imgui.h"
+#include "imgui/imgui.h"
 #endif
 
 namespace PresentationCollision
