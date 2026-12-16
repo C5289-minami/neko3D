@@ -116,7 +116,7 @@
       <PreprocessorDefinitions>WIN32;_DEBUG;_WINDOWS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
       <ConformanceMode>true</ConformanceMode>
       <LanguageStandard>stdcpp17</LanguageStandard>
-      <AdditionalIncludeDirectories>$(DxLibDir);$(ProjectDir)imgui;$(ProjectDir)SSPlayer;$(ProjectDir)imgui\backends;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>$(ProjectDir);$(DxLibDir);$(ProjectDir)imgui;$(ProjectDir)SSPlayer;$(ProjectDir)imgui\backends;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <MultiProcessorCompilation>true</MultiProcessorCompilation>
       <RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
     </ClCompile>
@@ -140,7 +140,7 @@
       <PreprocessorDefinitions>WIN32;NDEBUG;_WINDOWS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
       <ConformanceMode>true</ConformanceMode>
       <LanguageStandard>stdcpp17</LanguageStandard>
-      <AdditionalIncludeDirectories>$(DxLibDir);$(ProjectDir)imgui;$(ProjectDir)SSPlayer;$(ProjectDir)imgui\backends;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>$(ProjectDir);$(DxLibDir);$(ProjectDir)imgui;$(ProjectDir)SSPlayer;$(ProjectDir)imgui\backends;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <MultiProcessorCompilation>true</MultiProcessorCompilation>
       <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
     </ClCompile>
@@ -164,7 +164,7 @@
       <PreprocessorDefinitions>_DEBUG;_WINDOWS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
       <ConformanceMode>true</ConformanceMode>
       <LanguageStandard>stdcpp17</LanguageStandard>
-      <AdditionalIncludeDirectories>$(ProjectDir)Effekseer\プロジェクトに追加すべきファイル_VC用;$(DxLibDir);$(ProjectDir)imgui;$(ProjectDir)SSPlayer;$(ProjectDir)imgui\backends;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>$(ProjectDir);$(ProjectDir)Effekseer\プロジェクトに追加すべきファイル_VC用;$(DxLibDir);$(ProjectDir)imgui;$(ProjectDir)SSPlayer;$(ProjectDir)imgui\backends;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <MultiProcessorCompilation>true</MultiProcessorCompilation>
       <RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
     </ClCompile>
@@ -187,7 +187,7 @@
       <PreprocessorDefinitions>_DEBUG;_WINDOWS;NEKO_PRESENTATION;%(PreprocessorDefinitions)</PreprocessorDefinitions>
       <ConformanceMode>true</ConformanceMode>
       <LanguageStandard>stdcpp17</LanguageStandard>
-      <AdditionalIncludeDirectories>$(ProjectDir)Effekseer\プロジェクトに追加すべきファイル_VC用;$(DxLibDir);$(ProjectDir)imgui;$(ProjectDir)SSPlayer;$(ProjectDir)imgui\backends;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>$(ProjectDir);$(ProjectDir)Effekseer\プロジェクトに追加すべきファイル_VC用;$(DxLibDir);$(ProjectDir)imgui;$(ProjectDir)SSPlayer;$(ProjectDir)imgui\backends;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <MultiProcessorCompilation>true</MultiProcessorCompilation>
       <RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
       <Optimization>Disabled</Optimization>
@@ -212,7 +212,7 @@
       <PreprocessorDefinitions>NDEBUG;_WINDOWS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
       <ConformanceMode>true</ConformanceMode>
       <LanguageStandard>stdcpp17</LanguageStandard>
-      <AdditionalIncludeDirectories>$(ProjectDir)Effekseer\プロジェクトに追加すべきファイル_VC用;$(DxLibDir);$(ProjectDir)imgui;$(ProjectDir)SSPlayer;$(ProjectDir)imgui\backends;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>$(ProjectDir);$(ProjectDir)Effekseer\プロジェクトに追加すべきファイル_VC用;$(DxLibDir);$(ProjectDir)imgui;$(ProjectDir)SSPlayer;$(ProjectDir)imgui\backends;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <MultiProcessorCompilation>true</MultiProcessorCompilation>
       <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
     </ClCompile>
@@ -230,75 +230,75 @@
     </Manifest>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClInclude Include="ActorBase.h" />
-    <ClInclude Include="AnimationHandle.h" />
-    <ClInclude Include="AttackBaseState.h" />
-    <ClInclude Include="AttackStateMachine.h" />
-    <ClInclude Include="AttackStateType.h" />
-    <ClInclude Include="Basket.h" />
-    <ClInclude Include="BossAI.h" />
-    <ClInclude Include="BossAnimType.h" />
-    <ClInclude Include="BossDownState.h" />
-    <ClInclude Include="BossSlamSkill.h" />
-    <ClInclude Include="Boss.h" />
-    <ClInclude Include="BossAttackState.h" />
-    <ClInclude Include="BossAttackType.h" />
-    <ClInclude Include="BossBaseState.h" />
-    <ClInclude Include="BossClapSkill.h" />
-    <ClInclude Include="BossDieState.h" />
-    <ClInclude Include="BossFlinchState.h" />
-    <ClInclude Include="BossIdleState.h" />
-    <ClInclude Include="BossPoseSkill.h" />
-    <ClInclude Include="BossStateMachine.h" />
-    <ClInclude Include="BossStateType.h" />
-    <ClInclude Include="BossTailWhipSkill.h" />
-    <ClInclude Include="ButtonLabel.h" />
-    <ClInclude Include="CameraDirector.h" />
+    <ClInclude Include="40_Gameplay\Actors\Base\ActorBase.h" />
+    <ClInclude Include="10_Core\Animation\AnimationHandle.h" />
+    <ClInclude Include="40_Gameplay\Actors\Base\Attack\AttackBaseState.h" />
+    <ClInclude Include="40_Gameplay\Actors\Base\Attack\AttackStateMachine.h" />
+    <ClInclude Include="40_Gameplay\Actors\Base\Attack\AttackStateType.h" />
+    <ClInclude Include="40_Gameplay\Actors\Room\Basket.h" />
+    <ClInclude Include="40_Gameplay\Actors\Boss\AI\BossAI.h" />
+    <ClInclude Include="40_Gameplay\Actors\Boss\BossAnimType.h" />
+    <ClInclude Include="40_Gameplay\Actors\Boss\State\Down\BossDownState.h" />
+    <ClInclude Include="40_Gameplay\Actors\Boss\State\Attack\Skill\BossSlamSkill.h" />
+    <ClInclude Include="40_Gameplay\Actors\Boss\Boss.h" />
+    <ClInclude Include="40_Gameplay\Actors\Boss\State\Attack\BossAttackState.h" />
+    <ClInclude Include="40_Gameplay\Actors\Boss\BossAttackType.h" />
+    <ClInclude Include="40_Gameplay\Actors\Boss\State\Base\BossBaseState.h" />
+    <ClInclude Include="40_Gameplay\Actors\Boss\State\Attack\Skill\BossClapSkill.h" />
+    <ClInclude Include="40_Gameplay\Actors\Boss\State\Die\BossDieState.h" />
+    <ClInclude Include="40_Gameplay\Actors\Boss\State\flinch\BossFlinchState.h" />
+    <ClInclude Include="40_Gameplay\Actors\Boss\State\Idle\BossIdleState.h" />
+    <ClInclude Include="40_Gameplay\Actors\Boss\State\Attack\Skill\Base\BossPoseSkill.h" />
+    <ClInclude Include="40_Gameplay\Actors\Boss\State\Base\BossStateMachine.h" />
+    <ClInclude Include="40_Gameplay\Actors\Boss\State\Base\BossStateType.h" />
+    <ClInclude Include="40_Gameplay\Actors\Boss\State\Attack\Skill\BossTailWhipSkill.h" />
+    <ClInclude Include="10_Core\UI\ButtonLabel.h" />
+    <ClInclude Include="10_Core\Camera\Director\CameraDirector.h" />
     <ClInclude Include="PresentationCamera.h" />
     <ClInclude Include="PresentationClock.h" />
     <ClInclude Include="PresentationCollision.h" />
     <ClInclude Include="CatViewerScene.h" />
-    <ClInclude Include="CameraObjectManager.h" />
-    <ClInclude Include="CameraPose.h" />
-    <ClInclude Include="CameraShake.h" />
-    <ClInclude Include="CameraShakeType.h" />
-    <ClInclude Include="CameraTransition.h" />
-    <ClInclude Include="GameSceneGameOverState.h" />
-    <ClInclude Include="TwoFrameUIAnimator.h" />
-    <ClInclude Include="PlayerActionEvent.h" />
-    <ClInclude Include="SoundManager.h" />
-    <ClInclude Include="StatusUI.h" />
-    <ClInclude Include="TutorialChecklist.h" />
-    <ClInclude Include="GameBaseState.h" />
-    <ClInclude Include="GameSceneBattleState.h" />
-    <ClInclude Include="GameSceneClearState.h" />
-    <ClInclude Include="GameSceneSelectState.h" />
-    <ClInclude Include="GameSceneTitleState.h" />
-    <ClInclude Include="GameSceneTutorialState.h" />
-    <ClInclude Include="GameStateMachine.h" />
-    <ClInclude Include="GameStateType.h" />
-    <ClInclude Include="GameTestScene.h" />
-    <ClInclude Include="JumpStand.h" />
-    <ClInclude Include="Matrix.h" />
-    <ClInclude Include="ModelAnimation.h" />
-    <ClInclude Include="ModelConfigScene.h" />
-    <ClInclude Include="ModelObjectManager.h" />
-    <ClInclude Include="ModelType.h" />
-    <ClInclude Include="ObjectTransform.h" />
-    <ClInclude Include="ShaderTestScene.h" />
-    <ClInclude Include="BossWalkState.h" />
-    <ClInclude Include="Camera.h" />
-    <ClInclude Include="CharSettings.h" />
-    <ClInclude Include="DebugScene.h" />
-    <ClInclude Include="Button.h" />
-    <ClInclude Include="ButtonUI.h" />
-    <ClInclude Include="Collision.h" />
-    <ClInclude Include="ModelCollision.h" />
-    <ClInclude Include="Consts.h" />
-    <ClInclude Include="DebugUI.h" />
+    <ClInclude Include="40_Gameplay\Debug\CameraObjectManager.h" />
+    <ClInclude Include="10_Core\Camera\Pose\CameraPose.h" />
+    <ClInclude Include="10_Core\Camera\CameraShake\CameraShake.h" />
+    <ClInclude Include="10_Core\Camera\CameraShake\CameraShakeType.h" />
+    <ClInclude Include="10_Core\Camera\Pose\CameraTransition.h" />
+    <ClInclude Include="30_Scenes\Game\StateMashine\GameSceneGameOverState\GameSceneGameOverState.h" />
+    <ClInclude Include="10_Core\UI\TwoFrameUIAnimator\TwoFrameUIAnimator.h" />
+    <ClInclude Include="40_Gameplay\Actors\Player\PlayerActionEvent.h" />
+    <ClInclude Include="10_Core\Sound\SoundManager.h" />
+    <ClInclude Include="15_System\StatusUI\StatusUI.h" />
+    <ClInclude Include="15_System\Tutorial\TutorialChecklist.h" />
+    <ClInclude Include="30_Scenes\Game\StateMashine\GameBaseState.h" />
+    <ClInclude Include="30_Scenes\Game\StateMashine\GameSceneBattleState\GameSceneBattleState.h" />
+    <ClInclude Include="30_Scenes\Game\StateMashine\GameSceneClearState\GameSceneClearState.h" />
+    <ClInclude Include="30_Scenes\Game\StateMashine\GameSceneSelectState\GameSceneSelectState.h" />
+    <ClInclude Include="30_Scenes\Game\StateMashine\GameSceneTitleState\GameSceneTitleState.h" />
+    <ClInclude Include="30_Scenes\Game\StateMashine\GameSceneTutorialState\GameSceneTutorialState.h" />
+    <ClInclude Include="30_Scenes\Game\StateMashine\GameStateMachine.h" />
+    <ClInclude Include="30_Scenes\Game\StateMashine\GameStateType.h" />
+    <ClInclude Include="30_Scenes\Test\GameTest\GameTestScene.h" />
+    <ClInclude Include="40_Gameplay\Actors\Room\JumpStand.h" />
+    <ClInclude Include="10_Core\Math\Matrix.h" />
+    <ClInclude Include="10_Core\Animation\ModelAnimation.h" />
+    <ClInclude Include="30_Scenes\Test\ModelConfig\ModelConfigScene.h" />
+    <ClInclude Include="40_Gameplay\Debug\ModelObjectManager.h" />
+    <ClInclude Include="Shader\ModelType.h" />
+    <ClInclude Include="40_Gameplay\Actors\Base\ObjectTransform.h" />
+    <ClInclude Include="30_Scenes\Test\Shader\ShaderTestScene.h" />
+    <ClInclude Include="40_Gameplay\Actors\Boss\State\Walk\BossWalkState.h" />
+    <ClInclude Include="10_Core\Camera\Base\Camera.h" />
+    <ClInclude Include="40_Gameplay\Actors\Player\Character\CharSettings.h" />
+    <ClInclude Include="30_Scenes\Test\SpriteStudio\DebugScene.h" />
+    <ClInclude Include="10_Core\Button.h" />
+    <ClInclude Include="10_Core\UI\ButtonUI.h" />
+    <ClInclude Include="40_Gameplay\Collision\Collision.h" />
+    <ClInclude Include="40_Gameplay\Collision\ModelCollision.h" />
+    <ClInclude Include="10_Core\Consts.h" />
+    <ClInclude Include="AboutDebug\DebugUI.h" />
     <ClInclude Include="UiFramebufferScale.h" />
-    <ClInclude Include="DrawableObject.h" />
-    <ClInclude Include="DxConv.h" />
+    <ClInclude Include="40_Gameplay\Actors\Base\DrawableObject.h" />
+    <ClInclude Include="10_Core\Math\DxConv.h" />
     <ClInclude Include="DxPlus\Color.h" />
     <ClInclude Include="DxPlus\Debug.h" />
     <ClInclude Include="DxPlus\DxPlus.h" />
@@ -315,11 +315,11 @@
     <ClInclude Include="DxPlus\TextAnimator.h" />
     <ClInclude Include="DxPlus\Utils.h" />
     <ClInclude Include="DxPlus\Vector2.h" />
-    <ClInclude Include="EffectManager.h" />
-    <ClInclude Include="GameContext.h" />
-    <ClInclude Include="GameScene.h" />
-    <ClInclude Include="Grid.h" />
-    <ClInclude Include="IAttackSkill.h" />
+    <ClInclude Include="40_Gameplay\Effects\EffectManager.h" />
+    <ClInclude Include="10_Core\GameContext.h" />
+    <ClInclude Include="30_Scenes\Game\GameScene.h" />
+    <ClInclude Include="40_Gameplay\Debug\Grid.h" />
+    <ClInclude Include="40_Gameplay\Actors\Base\Attack\IAttackSkill.h" />
     <ClInclude Include="imgui\backends\imgui_impl_dx11.h" />
     <ClInclude Include="imgui\backends\imgui_impl_win32.h" />
     <ClInclude Include="imgui\imconfig.h" />
@@ -328,40 +328,40 @@
     <ClInclude Include="imgui\imstb_rectpack.h" />
     <ClInclude Include="imgui\imstb_textedit.h" />
     <ClInclude Include="imgui\imstb_truetype.h" />
-    <ClInclude Include="MathUtil.h" />
-    <ClInclude Include="ModelToonRenderer.h" />
-    <ClInclude Include="Motion.h" />
-    <ClInclude Include="RoomTestScene.h" />
-    <ClInclude Include="OutlineSettings.h" />
-    <ClInclude Include="Player.h" />
-    <ClInclude Include="PlayerAnimType.h" />
-    <ClInclude Include="PlayerBaseState.h" />
-    <ClInclude Include="PlayerIdleState.h" />
-    <ClInclude Include="PlayerGroomingState.h" />
-    <ClInclude Include="PlayerClimbingState.h" />
-    <ClInclude Include="PlayerJumpState.h" />
-    <ClInclude Include="PlayerDoubleJumpState.h" />
-    <ClInclude Include="PlayerAttackState.h" />
-    <ClInclude Include="PlayerDamagingState.h" />
-    <ClInclude Include="PlayerDieState.h" />
-    <ClInclude Include="PlayerUltimateAttackState.h" />
-    <ClInclude Include="PlayerUltimateEffect.h" />
-    <ClInclude Include="PlayerInput.h" />
-    <ClInclude Include="PlayerStateMachine.h" />
-    <ClInclude Include="PlayerStateType.h" />
-    <ClInclude Include="PlayerWalkState.h" />
-    <ClInclude Include="Raycast.h" />
-    <ClInclude Include="ResourceKeys.h" />
-    <ClInclude Include="ResourceManager.h" />
-    <ClInclude Include="ResultScene.h" />
-    <ClInclude Include="Room.h" />
-    <ClInclude Include="Scene.h" />
-    <ClInclude Include="SceneManager.h" />
-    <ClInclude Include="OutlineRenderer.h" />
-    <ClInclude Include="ShaderEffectController.h" />
-    <ClInclude Include="Sound3D.h" />
-    <ClInclude Include="SpriteStudioUI.h" />
-    <ClInclude Include="SSAnimation.h" />
+    <ClInclude Include="10_Core\Math\MathUtil.h" />
+    <ClInclude Include="Shader\Renderer\Model\ModelToonRenderer.h" />
+    <ClInclude Include="10_Core\Motion\Motion.h" />
+    <ClInclude Include="30_Scenes\Test\RoomTest\RoomTestScene.h" />
+    <ClInclude Include="Shader\Setting\OutlineSetting\OutlineSettings.h" />
+    <ClInclude Include="40_Gameplay\Actors\Player\Player.h" />
+    <ClInclude Include="40_Gameplay\Actors\Player\PlayerAnimType.h" />
+    <ClInclude Include="40_Gameplay\Actors\Player\State\Base\PlayerBaseState.h" />
+    <ClInclude Include="40_Gameplay\Actors\Player\State\Idle\PlayerIdleState.h" />
+    <ClInclude Include="40_Gameplay\Actors\Player\State\Grooming\PlayerGroomingState.h" />
+    <ClInclude Include="40_Gameplay\Actors\Player\State\Climbing\PlayerClimbingState.h" />
+    <ClInclude Include="40_Gameplay\Actors\Player\State\Jump\PlayerJumpState.h" />
+    <ClInclude Include="40_Gameplay\Actors\Player\State\DoubleJump\PlayerDoubleJumpState.h" />
+    <ClInclude Include="40_Gameplay\Actors\Player\State\Attack\PlayerAttackState.h" />
+    <ClInclude Include="40_Gameplay\Actors\Player\State\Damaging\PlayerDamagingState.h" />
+    <ClInclude Include="40_Gameplay\Actors\Player\State\Die\PlayerDieState.h" />
+    <ClInclude Include="40_Gameplay\Actors\Player\State\UltimateAttack\PlayerUltimateAttackState.h" />
+    <ClInclude Include="40_Gameplay\Actors\Player\State\UltimateAttack\PlayerUltimateEffect.h" />
+    <ClInclude Include="40_Gameplay\Actors\Player\PlayerInput.h" />
+    <ClInclude Include="40_Gameplay\Actors\Player\State\Base\PlayerStateMachine.h" />
+    <ClInclude Include="40_Gameplay\Actors\Player\State\Base\PlayerStateType.h" />
+    <ClInclude Include="40_Gameplay\Actors\Player\State\Walk\PlayerWalkState.h" />
+    <ClInclude Include="40_Gameplay\Physics\Raycast.h" />
+    <ClInclude Include="20_Resources\ResourceKeys.h" />
+    <ClInclude Include="20_Resources\ResourceManager.h" />
+    <ClInclude Include="30_Scenes\Result\ResultScene.h" />
+    <ClInclude Include="40_Gameplay\Actors\Room\Room.h" />
+    <ClInclude Include="30_Scenes\Base\Scene.h" />
+    <ClInclude Include="30_Scenes\Base\SceneManager.h" />
+    <ClInclude Include="Shader\Renderer\Outline\OutlineRenderer.h" />
+    <ClInclude Include="Shader\Setting\ShaderEffectController.h" />
+    <ClInclude Include="10_Core\Sound\Sound3D.h" />
+    <ClInclude Include="10_Core\UI\SpriteStudioUI.h" />
+    <ClInclude Include="10_Core\Animation\SSAnimation.h" />
     <ClInclude Include="SSPlayer\common\Animator\MersenneTwister.h" />
     <ClInclude Include="SSPlayer\common\Animator\ssplayer_cellmap.h" />
     <ClInclude Include="SSPlayer\common\Animator\ssplayer_effect.h" />
@@ -381,62 +381,62 @@
     <ClInclude Include="SSPlayer\SS6PlayerData.h" />
     <ClInclude Include="SSPlayer\SS6PlayerPlatform.h" />
     <ClInclude Include="SSPlayer\SS6PlayerTypes.h" />
-    <ClInclude Include="Stage.h" />
-    <ClInclude Include="State.h" />
-    <ClInclude Include="StateMachine.h" />
-    <ClInclude Include="StatusTestScene.h" />
-    <ClInclude Include="TitleScene.h" />
-    <ClInclude Include="ToonSettings.h" />
-    <ClInclude Include="TutorialObjective.h" />
-    <ClInclude Include="TutorialTaskManager.h" />
-    <ClInclude Include="TutorialType.h" />
-    <ClInclude Include="UIBase.h" />
-    <ClInclude Include="UIManager.h" />
-    <ClInclude Include="Vector3.h" />
-    <ClInclude Include="Volume.h" />
-    <ClInclude Include="PlayerWallJump.h" />
+    <ClInclude Include="40_Gameplay\Actors\Stage\Stage.h" />
+    <ClInclude Include="10_Core\StateMachine\State.h" />
+    <ClInclude Include="10_Core\StateMachine\StateMachine.h" />
+    <ClInclude Include="30_Scenes\Test\Status\StatusTestScene.h" />
+    <ClInclude Include="30_Scenes\Title\TitleScene.h" />
+    <ClInclude Include="Shader\Setting\ToonSetting\ToonSettings.h" />
+    <ClInclude Include="15_System\Tutorial\TutorialObjective.h" />
+    <ClInclude Include="15_System\Tutorial\TutorialTaskManager.h" />
+    <ClInclude Include="15_System\Tutorial\TutorialType.h" />
+    <ClInclude Include="10_Core\UI\UIBase.h" />
+    <ClInclude Include="10_Core\UI\UIManager.h" />
+    <ClInclude Include="10_Core\Math\Vector3.h" />
+    <ClInclude Include="10_Core\Sound\Volume.h" />
+    <ClInclude Include="40_Gameplay\Actors\Player\State\WallJump\PlayerWallJump.h" />
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="ActorBase.cpp" />
-    <ClCompile Include="BossAI.cpp" />
-    <ClCompile Include="BossDieState.cpp" />
-    <ClCompile Include="BossDownState.cpp" />
-    <ClCompile Include="BossFlinchState.cpp" />
-    <ClCompile Include="BossPoseSkill.cpp" />
-    <ClCompile Include="ButtonLabel.cpp" />
-    <ClCompile Include="Camera.cpp" />
-    <ClCompile Include="CameraDirector.cpp" />
+    <ClCompile Include="40_Gameplay\Actors\Base\ActorBase.cpp" />
+    <ClCompile Include="40_Gameplay\Actors\Boss\AI\BossAI.cpp" />
+    <ClCompile Include="40_Gameplay\Actors\Boss\State\Die\BossDieState.cpp" />
+    <ClCompile Include="40_Gameplay\Actors\Boss\State\Down\BossDownState.cpp" />
+    <ClCompile Include="40_Gameplay\Actors\Boss\State\flinch\BossFlinchState.cpp" />
+    <ClCompile Include="40_Gameplay\Actors\Boss\State\Attack\Skill\Base\BossPoseSkill.cpp" />
+    <ClCompile Include="10_Core\UI\ButtonLabel.cpp" />
+    <ClCompile Include="10_Core\Camera\Base\Camera.cpp" />
+    <ClCompile Include="10_Core\Camera\Director\CameraDirector.cpp" />
     <ClCompile Include="CatViewerScene.cpp" />
-    <ClCompile Include="CameraObjectManager.cpp" />
-    <ClCompile Include="CameraShake.cpp" />
-    <ClCompile Include="CameraTransition.cpp" />
-    <ClCompile Include="CharSettings.cpp" />
-    <ClCompile Include="AttackBaseState.cpp" />
-    <ClCompile Include="AttackStateMachine.cpp" />
-    <ClCompile Include="Boss.cpp" />
-    <ClCompile Include="BossAttackState.cpp" />
-    <ClCompile Include="BossIdleState.cpp" />
-    <ClCompile Include="BossStateMachine.cpp" />
-    <ClCompile Include="GameSceneBattleState.cpp" />
-    <ClCompile Include="GameSceneClearState.cpp" />
-    <ClCompile Include="GameSceneGameOverState.cpp" />
-    <ClCompile Include="GameSceneSelectState.cpp" />
-    <ClCompile Include="GameSceneTitleState.cpp" />
-    <ClCompile Include="GameSceneTutorialState.cpp" />
-    <ClCompile Include="GameStateMachine.cpp" />
-    <ClCompile Include="GameTestScene.cpp" />
-    <ClCompile Include="TwoFrameUIAnimator.cpp" />
-    <ClCompile Include="ModelAnimation.cpp" />
-    <ClCompile Include="ModelConfigScene.cpp" />
-    <ClCompile Include="ModelObjectManager.cpp" />
-    <ClCompile Include="PlayerWallJump.cpp" />
-    <ClCompile Include="ShaderTestScene.cpp" />
-    <ClCompile Include="BossWalkState.cpp" />
-    <ClCompile Include="DebugScene.cpp" />
-    <ClCompile Include="Collision.cpp" />
-    <ClCompile Include="ModelCollision.cpp" />
-    <ClCompile Include="DebugUI.cpp" />
-    <ClCompile Include="DrawableObject.cpp" />
+    <ClCompile Include="40_Gameplay\Debug\CameraObjectManager.cpp" />
+    <ClCompile Include="10_Core\Camera\CameraShake\CameraShake.cpp" />
+    <ClCompile Include="10_Core\Camera\Pose\CameraTransition.cpp" />
+    <ClCompile Include="40_Gameplay\Actors\Player\Character\CharSettings.cpp" />
+    <ClCompile Include="40_Gameplay\Actors\Base\Attack\AttackBaseState.cpp" />
+    <ClCompile Include="40_Gameplay\Actors\Base\Attack\AttackStateMachine.cpp" />
+    <ClCompile Include="40_Gameplay\Actors\Boss\Boss.cpp" />
+    <ClCompile Include="40_Gameplay\Actors\Boss\State\Attack\BossAttackState.cpp" />
+    <ClCompile Include="40_Gameplay\Actors\Boss\State\Idle\BossIdleState.cpp" />
+    <ClCompile Include="40_Gameplay\Actors\Boss\State\Base\BossStateMachine.cpp" />
+    <ClCompile Include="30_Scenes\Game\StateMashine\GameSceneBattleState\GameSceneBattleState.cpp" />
+    <ClCompile Include="30_Scenes\Game\StateMashine\GameSceneClearState\GameSceneClearState.cpp" />
+    <ClCompile Include="30_Scenes\Game\StateMashine\GameSceneGameOverState\GameSceneGameOverState.cpp" />
+    <ClCompile Include="30_Scenes\Game\StateMashine\GameSceneSelectState\GameSceneSelectState.cpp" />
+    <ClCompile Include="30_Scenes\Game\StateMashine\GameSceneTitleState\GameSceneTitleState.cpp" />
+    <ClCompile Include="30_Scenes\Game\StateMashine\GameSceneTutorialState\GameSceneTutorialState.cpp" />
+    <ClCompile Include="30_Scenes\Game\StateMashine\GameStateMachine.cpp" />
+    <ClCompile Include="30_Scenes\Test\GameTest\GameTestScene.cpp" />
+    <ClCompile Include="10_Core\UI\TwoFrameUIAnimator\TwoFrameUIAnimator.cpp" />
+    <ClCompile Include="10_Core\Animation\ModelAnimation.cpp" />
+    <ClCompile Include="30_Scenes\Test\ModelConfig\ModelConfigScene.cpp" />
+    <ClCompile Include="40_Gameplay\Debug\ModelObjectManager.cpp" />
+    <ClCompile Include="40_Gameplay\Actors\Player\State\WallJump\PlayerWallJump.cpp" />
+    <ClCompile Include="30_Scenes\Test\Shader\ShaderTestScene.cpp" />
+    <ClCompile Include="40_Gameplay\Actors\Boss\State\Walk\BossWalkState.cpp" />
+    <ClCompile Include="30_Scenes\Test\SpriteStudio\DebugScene.cpp" />
+    <ClCompile Include="40_Gameplay\Collision\Collision.cpp" />
+    <ClCompile Include="40_Gameplay\Collision\ModelCollision.cpp" />
+    <ClCompile Include="AboutDebug\DebugUI.cpp" />
+    <ClCompile Include="40_Gameplay\Actors\Base\DrawableObject.cpp" />
     <ClCompile Include="DxPlus\Debug.cpp" />
     <ClCompile Include="DxPlus\DxPlus.cpp" />
     <ClCompile Include="DxPlus\DxWrapper.cpp" />
@@ -448,10 +448,10 @@
     <ClCompile Include="DxPlus\Text.cpp" />
     <ClCompile Include="DxPlus\TextAnimator.cpp" />
     <ClCompile Include="DxPlus\Utils.cpp" />
-    <ClCompile Include="EffectManager.cpp" />
-    <ClCompile Include="GameContext.cpp" />
-    <ClCompile Include="GameScene.cpp" />
-    <ClCompile Include="Grid.cpp" />
+    <ClCompile Include="40_Gameplay\Effects\EffectManager.cpp" />
+    <ClCompile Include="10_Core\GameContext.cpp" />
+    <ClCompile Include="30_Scenes\Game\GameScene.cpp" />
+    <ClCompile Include="40_Gameplay\Debug\Grid.cpp" />
     <ClCompile Include="imgui\backends\imgui_impl_dx11.cpp" />
     <ClCompile Include="imgui\backends\imgui_impl_win32.cpp" />
     <ClCompile Include="imgui\imgui.cpp" />
@@ -459,35 +459,35 @@
     <ClCompile Include="imgui\imgui_draw.cpp" />
     <ClCompile Include="imgui\imgui_tables.cpp" />
     <ClCompile Include="imgui\imgui_widgets.cpp" />
-    <ClCompile Include="main.cpp" />
-    <ClCompile Include="ModelToonRenderer.cpp" />
-    <ClCompile Include="Motion.cpp" />
-    <ClCompile Include="RoomTestScene.cpp" />
-    <ClCompile Include="OutlineSettings.cpp" />
-    <ClCompile Include="Player.cpp" />
-    <ClCompile Include="PlayerIdleState.cpp" />
-    <ClCompile Include="PlayerGroomingState.cpp" />
-    <ClCompile Include="PlayerClimbingState.cpp" />
-    <ClCompile Include="PlayerJumpState.cpp" />
-    <ClCompile Include="PlayerDoubleJumpState.cpp" />
-    <ClCompile Include="PlayerAttackState.cpp" />
-    <ClCompile Include="PlayerDamagingState.cpp" />
-    <ClCompile Include="PlayerDieState.cpp" />
-    <ClCompile Include="PlayerUltimateAttackState.cpp" />
-    <ClCompile Include="PlayerUltimateEffect.cpp" />
-    <ClCompile Include="PlayerInput.cpp" />
-    <ClCompile Include="PlayerStateMachine.cpp" />
-    <ClCompile Include="PlayerWalkState.cpp" />
-    <ClCompile Include="Raycast.cpp" />
-    <ClCompile Include="ResourceManager.cpp" />
-    <ClCompile Include="ResultScene.cpp" />
-    <ClCompile Include="Room.cpp" />
-    <ClCompile Include="Scene.cpp" />
-    <ClCompile Include="SceneManager.cpp" />
-    <ClCompile Include="OutlineRenderer.cpp" />
-    <ClCompile Include="Sound3D.cpp" />
-    <ClCompile Include="SoundManager.cpp" />
-    <ClCompile Include="SpriteStudioUI.cpp" />
+    <ClCompile Include="00_App\main.cpp" />
+    <ClCompile Include="Shader\Renderer\Model\ModelToonRenderer.cpp" />
+    <ClCompile Include="10_Core\Motion\Motion.cpp" />
+    <ClCompile Include="30_Scenes\Test\RoomTest\RoomTestScene.cpp" />
+    <ClCompile Include="Shader\Setting\OutlineSetting\OutlineSettings.cpp" />
+    <ClCompile Include="40_Gameplay\Actors\Player\Player.cpp" />
+    <ClCompile Include="40_Gameplay\Actors\Player\State\Idle\PlayerIdleState.cpp" />
+    <ClCompile Include="40_Gameplay\Actors\Player\State\Grooming\PlayerGroomingState.cpp" />
+    <ClCompile Include="40_Gameplay\Actors\Player\State\Climbing\PlayerClimbingState.cpp" />
+    <ClCompile Include="40_Gameplay\Actors\Player\State\Jump\PlayerJumpState.cpp" />
+    <ClCompile Include="40_Gameplay\Actors\Player\State\DoubleJump\PlayerDoubleJumpState.cpp" />
+    <ClCompile Include="40_Gameplay\Actors\Player\State\Attack\PlayerAttackState.cpp" />
+    <ClCompile Include="40_Gameplay\Actors\Player\State\Damaging\PlayerDamagingState.cpp" />
+    <ClCompile Include="40_Gameplay\Actors\Player\State\Die\PlayerDieState.cpp" />
+    <ClCompile Include="40_Gameplay\Actors\Player\State\UltimateAttack\PlayerUltimateAttackState.cpp" />
+    <ClCompile Include="40_Gameplay\Actors\Player\State\UltimateAttack\PlayerUltimateEffect.cpp" />
+    <ClCompile Include="40_Gameplay\Actors\Player\PlayerInput.cpp" />
+    <ClCompile Include="40_Gameplay\Actors\Player\State\Base\PlayerStateMachine.cpp" />
+    <ClCompile Include="40_Gameplay\Actors\Player\State\Walk\PlayerWalkState.cpp" />
+    <ClCompile Include="40_Gameplay\Physics\Raycast.cpp" />
+    <ClCompile Include="20_Resources\ResourceManager.cpp" />
+    <ClCompile Include="30_Scenes\Result\ResultScene.cpp" />
+    <ClCompile Include="40_Gameplay\Actors\Room\Room.cpp" />
+    <ClCompile Include="30_Scenes\Base\Scene.cpp" />
+    <ClCompile Include="30_Scenes\Base\SceneManager.cpp" />
+    <ClCompile Include="Shader\Renderer\Outline\OutlineRenderer.cpp" />
+    <ClCompile Include="10_Core\Sound\Sound3D.cpp" />
+    <ClCompile Include="10_Core\Sound\SoundManager.cpp" />
+    <ClCompile Include="10_Core\UI\SpriteStudioUI.cpp" />
     <ClCompile Include="SSPlayer\common\Animator\ssplayer_effect.cpp" />
     <ClCompile Include="SSPlayer\common\Animator\ssplayer_effect2.cpp" />
     <ClCompile Include="SSPlayer\common\Animator\ssplayer_effectfunction.cpp" />
@@ -496,16 +496,16 @@
     <ClCompile Include="SSPlayer\common\Helper\DebugPrint.cpp" />
     <ClCompile Include="SSPlayer\SS6Player.cpp" />
     <ClCompile Include="SSPlayer\SS6PlayerPlatform.cpp" />
-    <ClCompile Include="Stage.cpp" />
-    <ClCompile Include="StateMachine.cpp" />
-    <ClCompile Include="StatusTestScene.cpp" />
-    <ClCompile Include="StatusUI.cpp" />
-    <ClCompile Include="TitleScene.cpp" />
-    <ClCompile Include="ToonSettings.cpp" />
-    <ClCompile Include="TutorialChecklist.cpp" />
-    <ClCompile Include="TutorialTaskManager.cpp" />
-    <ClCompile Include="UIBase.cpp" />
-    <ClCompile Include="UIManager.cpp" />
+    <ClCompile Include="40_Gameplay\Actors\Stage\Stage.cpp" />
+    <ClCompile Include="10_Core\StateMachine\StateMachine.cpp" />
+    <ClCompile Include="30_Scenes\Test\Status\StatusTestScene.cpp" />
+    <ClCompile Include="15_System\StatusUI\StatusUI.cpp" />
+    <ClCompile Include="30_Scenes\Title\TitleScene.cpp" />
+    <ClCompile Include="Shader\Setting\ToonSetting\ToonSettings.cpp" />
+    <ClCompile Include="15_System\Tutorial\TutorialChecklist.cpp" />
+    <ClCompile Include="15_System\Tutorial\TutorialTaskManager.cpp" />
+    <ClCompile Include="10_Core\UI\UIBase.cpp" />
+    <ClCompile Include="10_Core\UI\UIManager.cpp" />
   </ItemGroup>
   <ItemGroup>
     <None Include="Data\Config\camera_shots.json" />

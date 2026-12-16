@@ -1,9 +1,9 @@
 ﻿#include "ModelCollision.h"
-#include "DrawableObject.h"
-#include "ResourceManager.h"
-#include "ActorBase.h"
-#include "DxConv.h"
-#include "Player.h"
+#include "40_Gameplay/Actors/Base/DrawableObject.h"
+#include "20_Resources/ResourceManager.h"
+#include "40_Gameplay/Actors/Base/ActorBase.h"
+#include "10_Core/Math/DxConv.h"
+#include "40_Gameplay/Actors/Player/Player.h"
 #include <cmath>
 #include <filesystem>
 #include <iostream>
