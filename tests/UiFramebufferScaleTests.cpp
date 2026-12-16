@@ -1,4 +1,4 @@
-#include "../UiFramebufferScale.h"
+#include "../AboutDebug/UiFramebufferScale.h"
 
 #include <array>
 #include <cmath>
